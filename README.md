@@ -101,3 +101,5 @@ Docker is the recommended environment for parity with Contabo. Historical
 experiments in `docs/` describe older implementations; this README describes the
 current Chromium backend. `TRUST_PROXY=true` is only appropriate behind a proxy
 that overwrites `X-Real-IP` and prevents clients from bypassing it.
+
+## TODO
